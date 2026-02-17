@@ -1,0 +1,7 @@
+{
+  "name": "TaskGenius AI",
+  "description": "A production-ready task management application featuring AI-powered task breakdown, productivity analytics, and a modern Kanban interface.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
